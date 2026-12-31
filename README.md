@@ -7,6 +7,9 @@ A Spring Boot REST API for an online video game store, backed by a MySQL databas
 - Built the category endpoints (view, add, update and delete). Only admins can make changes.
 - Fixed a search bug that hid products that weren't featured.
 - Fixed an update bug where stock changes weren't saved.
+- Built the shopping cart
+- Added View, Add, Change Quantity, and clear
+- Shopping cart functions works only if the user is logged in
 
 ## Tools
 
@@ -49,4 +52,5 @@ Cart Test
 ## Interesting code
 <img width="812" height="402" alt="image" src="https://github.com/user-attachments/assets/d6469060-561c-4c1e-b3c3-76211f36bc0f" />
 
-I'd although this code is pretty simple it's pretty interesting because of it's function. It checks whether the product is already in the cart. If it's new, it adds with the quantity of 1. If not it's already in the cart then it just increases the quantity by 1, so you don't get any duplicate rows.
+
+Although this code is pretty simple, I thought it was interesting because of the function of the code. It cheecks whether the product is already in the cart. If it's in the cart, then it adds with a quantity of 1. If it's already in the cart, it increaes the quanitity of the product in the cart by 1 that way theres no duplicates.
