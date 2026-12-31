@@ -47,7 +47,6 @@ Cart Test
 
 
 ## Interesting code
+<img width="812" height="402" alt="image" src="https://github.com/user-attachments/assets/d6469060-561c-4c1e-b3c3-76211f36bc0f" />
 
-TODO: paste a short piece of code here.
-
-TODO: explain in your own words what it does and why you picked it.
+I'd although this code is pretty simple it's pretty interesting because of it's function. It checks whether the product is already in the cart. If it's new, it adds with the quantity of 1. If not it's already in the cart then it just increases the quantity by 1, so you don't get any duplicate rows.
