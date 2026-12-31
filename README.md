@@ -31,9 +31,20 @@ Java, Spring Boot, Spring Data JPA, MySQL, Insomnia, IntelliJ
 
 ## Screenshots
 
-![Home page](images/home.png)
+Home Screen 
 
-![Insomnia tests](images/insomnia.png)
+<img width="2555" height="1389" alt="image" src="https://github.com/user-attachments/assets/10cc187b-53d6-4f5e-afa1-199c9e361818" />
+
+
+Insomnia Test
+
+<img width="1506" height="865" alt="image" src="https://github.com/user-attachments/assets/c946ad95-7270-4788-aa2d-50a706d1ccd5" />
+
+Cart Test
+
+<img width="2557" height="1384" alt="image" src="https://github.com/user-attachments/assets/721d01d3-1b2a-4d61-8a95-e8e1e3b23c59" />
+
+
 
 ## Interesting code
 
